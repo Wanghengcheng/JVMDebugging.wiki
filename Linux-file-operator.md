@@ -78,3 +78,6 @@ sublime
 
 张荣华 阿里
 周涛明 阿里
+
+
+psp 看绑定IP 机器分组信息    etc/hosts  ihost hostplus etc下面的文件很重要  etc/profile     环境配置
