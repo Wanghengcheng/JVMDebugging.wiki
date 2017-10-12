@@ -1,4 +1,3 @@
-Welcome to the JVMDebugging wiki!
 Java 堆： 新生代， 老年代。 再细致一点分的话eden空间 from survivor, to survivor空间。
 如果这些空间用完则抛出outofmemory error.
 
@@ -7,7 +6,7 @@ Java 堆： 新生代， 老年代。 再细致一点分的话eden空间 from su
 方法区内存满的话 也抛出outofmemory error.
 
 运行时常量池: string.intern()
-
+You can specify an alternative file name or directory with the -XX:HeapDumpPath= option
 
 
 
