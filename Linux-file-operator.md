@@ -56,3 +56,18 @@ sudo 不需要输入切换身份的密码
 用sudo 需要用root 用户 用visudo命令增加要有root权限的用户 修改的其实是/etc/sudoers文件
 
 只需要在76行处加：username ALL=(ALL)  ALL 即可
+
+netstate
+
+ssh username@ip
+如果远程里面可以ssh ip 表示当前用户链接。
+
+sed 处理行
+
+awk 处理列 处理文件
+
+netstat -anp| grep 80
+
+ctrl z
+
+！mvn 表示最后一次执行的快捷键
