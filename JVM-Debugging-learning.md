@@ -6,7 +6,13 @@ Java 堆： 新生代， 老年代。 再细致一点分的话eden空间 from su
 方法区内存满的话 也抛出outofmemory error.
 
 运行时常量池: string.intern()
+
 You can specify an alternative file name or directory with the -XX:HeapDumpPath= option
+
+
+question:
+ali 怎么生成dump文件。
+ali 用什么工具来分析dump文件（jhat visual vm, eclipse memory analyzer）
 
 
 
