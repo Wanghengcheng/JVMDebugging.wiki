@@ -27,7 +27,7 @@ mkdir
 
 rmdir
 
-. 当前目录
-.. 上一个目录
-~ 当前用户根目录
-~account account用户的根目录
+*  . 当前目录
+*  .. 上一个目录
+*  ~ 当前用户根目录
+*  ~account account用户的根目录
