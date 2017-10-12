@@ -1,3 +1,7 @@
+**查找文件**
+
+whereis locate find 命令
+
 **文件操作命令：**
 
 touch 创建一个新文件
