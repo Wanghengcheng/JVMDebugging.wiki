@@ -51,3 +51,8 @@ chown: 改变文件所有者
 chmod: 改变文件的权限
 
 su - vbird 切换身份为vbird
+sudo 不需要输入切换身份的密码
+
+用sudo 需要用root 用户 用visudo命令增加要有root权限的用户 修改的其实是/etc/sudoers文件
+
+只需要在76行处加：username ALL=(ALL)  ALL 即可
