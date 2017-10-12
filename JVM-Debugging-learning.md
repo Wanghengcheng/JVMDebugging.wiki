@@ -1,0 +1,14 @@
+Welcome to the JVMDebugging wiki!
+Java 堆： 新生代， 老年代。 再细致一点分的话eden空间 from survivor, to survivor空间。
+如果这些空间用完则抛出outofmemory error.
+
+方法区： 存储类信息，常量，静态变量。 方法区的空间是永久代。 只针对hotspot虚拟机
+永久代上限设置： -XX:MaxPermSize
+方法区内存满的话 也抛出outofmemory error.
+
+运行时常量池: string.intern()
+
+
+
+
+
