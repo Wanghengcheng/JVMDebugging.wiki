@@ -66,6 +66,9 @@ sed 处理行
 
 awk 处理列 处理文件
 
+awk很好的学习文章
+http://www.techug.com/post/awk.html
+
 netstat -anp| grep 80
 
 ctrl z
