@@ -66,6 +66,8 @@ sed 处理行
 
 awk 处理列 处理文件
 
+cat /etc/passwd|awk -F ":" '{print $5}' |awk '/Server/ {print}' 
+
 awk很好的学习文章
 http://www.techug.com/post/awk.html
 
