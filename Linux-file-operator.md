@@ -81,3 +81,7 @@ sublime
 
 
 psp 看绑定IP 机器分组信息    etc/hosts  ihost hostplus etc下面的文件很重要  etc/profile     环境配置
+
+vim 操作
+0 所行行首
+$ 所行行尾
