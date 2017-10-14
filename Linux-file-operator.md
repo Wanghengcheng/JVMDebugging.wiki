@@ -93,6 +93,8 @@ ps命令用来列出系统中当前运行的那些进程。ps命令列出的是�
 关于top or uptime 命令的load average介绍
 http://blog.csdn.net/tonyxf121/article/details/46637423
 
+load 高 cpu 低 io wait可能性较高
+
 vim 操作
 0 所行行首
 $ 所行行尾
