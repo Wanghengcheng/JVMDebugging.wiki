@@ -14,3 +14,9 @@ sudo -u admin kill -9 30888
 编译部署新应用
 sudo -u admin -H ./build.sh
 
+
+BCP脚本实时监控
+
+强弱依赖 EOS
+
+限流降级
