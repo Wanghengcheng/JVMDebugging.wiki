@@ -66,6 +66,9 @@ sed 处理行
 
 awk 处理列 处理文件
 
+sed awk很好的使用例子
+http://www.cnblogs.com/shangzekai/p/5715373.html
+
 cat /etc/passwd|awk -F ":" '{print $5}' |awk '/Server/ {print}' 
 
 awk很好的学习文章
