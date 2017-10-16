@@ -20,3 +20,6 @@ BCP脚本实时监控
 强弱依赖 EOS
 
 限流降级
+
+给类环境介绍
+https://www.atatech.org/articles/81541
