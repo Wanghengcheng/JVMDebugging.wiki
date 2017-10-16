@@ -23,3 +23,5 @@ BCP脚本实时监控
 
 给类环境介绍
 https://www.atatech.org/articles/81541
+
+学习aone 和 gitlab ，还有远程调试
