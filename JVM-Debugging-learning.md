@@ -14,6 +14,12 @@ question:
 ali 怎么生成dump文件。
 ali 用什么工具来分析dump文件（jhat visual vm, eclipse memory analyzer）
 
+jstack 的应用
+http://www.jianshu.com/p/6690f7e92f27
+
+jps 查看java 进程
+
+jmap dump file
 
 
 
