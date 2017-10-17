@@ -21,5 +21,7 @@ jps 查看java 进程
 
 jmap dump file
 
+很好的full gc解决方法
+http://blog.csdn.net/endlu/article/details/51144739
 
 
