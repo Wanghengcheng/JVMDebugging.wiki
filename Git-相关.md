@@ -37,4 +37,10 @@ git reset --hard 3628164 回退到的版本号
 
  git log --oneline --before={3.weeks.ago} --after={2010-04-18} --no-merges
 
+准备合并dev分支，请注意--no-ff参数，表示禁用Fast forward:$ git merge --no-ff -m "merge with no-ff" dev
+
+修复bug时，我们会通过创建新的bug分支进行修复，然后合并，最后删除；
+
+当手头工作没有完成时，先把工作现场git stash一下，然后去修复bug，修复后，再git stash pop，回到工作现场
+
 
