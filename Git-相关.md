@@ -21,7 +21,7 @@ git reset --hard 3628164 回退到的版本号
 
 查看分支$ git branch
 
-创建dev分支，然后切换到dev分支：$ git checkout -b dev
+从master创建dev分支，然后切换到dev分支：$ git checkout -b dev master
 
 查看分支：git branch
 
