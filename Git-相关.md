@@ -35,6 +35,6 @@ git reset --hard 3628164 回退到的版本号
 
 删除分支：git branch -d <name>
 
-
+ git log --oneline --before={3.weeks.ago} --after={2010-04-18} --no-merges
 
 
